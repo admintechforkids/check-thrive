@@ -6,7 +6,7 @@
         },
         "backend": {
             "root": "backend",
-            "entrypoint": "backend/server.js",
+            "entrypoint": "server.js",
             "framework": "express"
         }
     },
